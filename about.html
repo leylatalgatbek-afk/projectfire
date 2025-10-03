@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      @media (max-width: 900px) {
+        .container {
+          flex-direction: column !important;
+        }
+        .first,
+        .second {
+          width: 100% !important;
+          min-width: 0 !important;
+          padding: 10px !important;
+          grid-template-columns: 1fr !important;
+        }
+        .first > div,
+        .second > div {
+          grid-column: 1/2 !important;
+        }
+      }
+      @media (max-width: 900px) {
+        .container {
+          flex-direction: column !important;
+        }
+        .first,
+        .second {
+          width: 100% !important;
+          min-width: 0 !important;
+          padding: 10px !important;
+          display: flex !important;
+          flex-wrap: wrap !important;
+          gap: 10px !important;
+        }
+        .first > div,
+        .second > div {
+          flex: 0 0 33.33%;
+          max-width: 33.33%;
+          box-sizing: border-box;
+          grid-column: auto !important;
+        }
+      }
+      body {
+        background-color: rgb(18, 18, 43);
+        width: 100%;
+        min-height: 100%;
+        display: grid;
+      }
+      .first {
+        width: 50%;
+        height: 80%;
+        min-height: 100vh;
+        display: grid;
+        /* grid-template-columns: repeat(4, 1fr);
+        grid-template-rows: repeat(5, 1fr); */
+        padding: 20px;
+        box-sizing: border-box;
+        gap: 15px;
+        grid-column: 1/2;
+        grid-row: auto;
+      }
+      .box1 {
+        grid-column: 1/2;
+        grid-row: 1/2;
+        width: 400px;
+        overflow: hidden;
+        border-radius: 20px 0px 0px 20px;
+      }
+      .box2 {
+        grid-column: 2/3;
+        grid-row: 1/2;
+        width: 200px;
+        display: flex;
+        flex-direction: column;
+        background-color: rgb(233, 234, 235);
+        border-radius: 0px 20px 20px 0px;
+        padding: 10px;
+      }
+      .box3 {
+        grid-column: 1/2;
+        grid-row: 2/3;
+        overflow: hidden;
+        border-radius: 20px 0px 0px 20px;
+        width: 400px;
+      }
+      .box4 {
+        grid-column: 2/3;
+        grid-row: 2/3;
+        flex-direction: column;
+        background-color: rgb(233, 234, 235);
+        border-radius: 0px 20px 20px 0px;
+        padding: 10px;
+        width: 200px;
+        height: 250px;
+      }
+      .box5 {
+        grid-column: 1/2;
+        grid-row: 3/4;
+        overflow: hidden;
+        border-radius: 20px 0px 0px 20px;
+        width: 400px;
+      }
+      .box6 {
+        grid-column: 2/3;
+        grid-row: 3/4;
+        flex-direction: column;
+        background-color: rgb(233, 234, 235);
+        border-radius: 0px 20px 20px 0px;
+        padding: 10px;
+        width: 200px;
+      }
+      .box7 {
+        grid-column: 1/2;
+        grid-row: 4/5;
+        overflow: hidden;
+        border-radius: 20px 0px 0px 20px;
+        width: 400px;
+      }
+      .box8 {
+        grid-column: 2/3;
+        grid-row: 4/5;
+        flex-direction: column;
+        background-color: rgb(233, 234, 235);
+        border-radius: 0px 20px 20px 0px;
+        padding: 10px;
+        width: 200px;
+      }
+      .box9 {
+        grid-column: 1/2;
+        grid-row: 5/6;
+        overflow: hidden;
+        border-radius: 20px 0px 0px 20px;
+        width: 400px;
+      }
+      .box10 {
+        grid-column: 2/3;
+        grid-row: 5/6;
+        flex-direction: column;
+        background-color: rgb(233, 234, 235);
+        border-radius: 0px 20px 20px 0px;
+        padding: 10px;
+        width: 200px;
+      }
+      .second {
+        width: 50%;
+        height: 80%;
+        min-height: 100vh;
+        display: grid;
+        /* grid-template-columns: repeat(4, 1fr);
+        grid-template-rows: repeat(5, 1fr); */
+        padding: 20px;
+        box-sizing: border-box;
+        gap: 15px;
+        grid-column: 2/3;
+        grid-row: auto;
+      }
+      .box11 {
+        grid-column: 1/2;
+        grid-row: 1/2;
+        overflow: hidden;
+        border-radius: 20px 0px 0px 20px;
+        width: 400px;
+      }
+      .box22 {
+        grid-column: 2/3;
+        grid-row: 1/2;
+        display: flex;
+        flex-direction: column;
+        background-color: rgb(233, 234, 235);
+        border-radius: 0px 20px 20px 0px;
+        padding: 10px;
+        width: 200px;
+      }
+      .box33 {
+        grid-column: 1/2;
+        grid-row: 2/3;
+        overflow: hidden;
+        border-radius: 20px 0px 0px 20px;
+        height: 270px;
+      }
+      .box44 {
+        grid-column: 2/3;
+        grid-row: 2/3;
+        flex-direction: column;
+        background-color: rgb(233, 234, 235);
+        border-radius: 0px 20px 20px 0px;
+        padding: 10px;
+      }
+      .box55 {
+        grid-column: 1/2;
+        grid-row: 3/4;
+        overflow: hidden;
+        border-radius: 20px 0px 0px 20px;
+      }
+      .box66 {
+        grid-column: 2/3;
+        grid-row: 3/4;
+        flex-direction: column;
+        background-color: rgb(233, 234, 235);
+        border-radius: 0px 20px 20px 0px;
+        padding: 10px;
+        height: 280px;
+      }
+      .box77 {
+        grid-column: 1/2;
+        grid-row: 4/5;
+        overflow: hidden;
+        border-radius: 20px 0px 0px 20px;
+      }
+      .box88 {
+        grid-column: 2/3;
+        grid-row: 4/5;
+        flex-direction: column;
+        background-color: rgb(233, 234, 235);
+        border-radius: 0px 20px 20px 0px;
+        padding: 10px;
+        height: 220px;
+      }
+      .box99 {
+        grid-column: 1/2;
+        grid-row: 5/6;
+        overflow: hidden;
+        border-radius: 20px 0px 0px 20px;
+      }
+      .box1010 {
+        grid-column: 2/3;
+        grid-row: 5/6;
+        flex-direction: column;
+        background-color: rgb(233, 234, 235);
+        border-radius: 0px 20px 20px 0px;
+        padding: 10px;
+      }
+      .uch {
+        width: 50%;
+        height: 80%;
+        min-height: 100vh;
+        display: grid;
+        /* grid-template-columns: repeat(4, 1fr);
+        grid-template-rows: repeat(5, 1fr); */
+        padding: 20px;
+        box-sizing: border-box;
+        gap: 15px;
+        grid-column: 2/3;
+        grid-row: auto;
+      }
+      .box111 {
+        grid-column: 1/2;
+        grid-row: 1/2;
+        width: 400px;
+        overflow: hidden;
+        border-radius: 20px 0px 0px 20px;
+      }
+      .box222 {
+        grid-column: 2/3;
+        grid-row: 1/2;
+        width: 200px;
+        display: flex;
+        flex-direction: column;
+        background-color: rgb(233, 234, 235);
+        border-radius: 0px 20px 20px 0px;
+        padding: 10px;
+      }
+      .box333 {
+        grid-column: 1/2;
+        grid-row: 2/3;
+        overflow: hidden;
+        border-radius: 20px 0px 0px 20px;
+        width: 400px;
+      }
+      .box444 {
+        grid-column: 2/3;
+        grid-row: 2/3;
+        flex-direction: column;
+        background-color: rgb(233, 234, 235);
+        border-radius: 0px 20px 20px 0px;
+        padding: 10px;
+        width: 200px;
+      }
+      .box555 {
+        grid-column: 1/2;
+        grid-row: 3/4;
+        overflow: hidden;
+        border-radius: 20px 0px 0px 20px;
+        width: 400px;
+      }
+      .box666 {
+        grid-column: 2/3;
+        grid-row: 3/4;
+        flex-direction: column;
+        background-color: rgb(233, 234, 235);
+        border-radius: 0px 20px 20px 0px;
+        padding: 10px;
+        width: 200px;
+      }
+      .box777 {
+        grid-column: 1/2;
+        grid-row: 4/5;
+        overflow: hidden;
+        border-radius: 20px 0px 0px 20px;
+        width: 400px;
+      }
+      .box888 {
+        grid-column: 2/3;
+        grid-row: 4/5;
+        flex-direction: column;
+        background-color: rgb(233, 234, 235);
+        border-radius: 0px 20px 20px 0px;
+        padding: 10px;
+        width: 200px;
+      }
+      .box999 {
+        grid-column: 1/2;
+        grid-row: 5/6;
+        overflow: hidden;
+        border-radius: 20px 0px 0px 20px;
+        width: 400px;
+      }
+      .box101010 {
+        grid-column: 2/3;
+        grid-row: 5/6;
+        flex-direction: column;
+        background-color: rgb(233, 234, 235);
+        border-radius: 0px 20px 20px 0px;
+        padding: 10px;
+        width: 200px;
+      }
+      .container {
+        /* display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-rows: auto; */
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: row;
+        width: 100%;
+        height: 100%;
+      }
+      @media (max-width: 768px) {
+        .first,
+        .second {
+          grid-template-columns: 1fr;
+          grid-template-rows: auto;
+        }
+
+        .image-box,
+        .text-box {
+          grid-column: 2fr;
+          grid-row: auto;
+          border-radius: 20px;
+        }
+
+        h1 {
+          font-size: 24px;
+        }
+
+        p {
+          font-size: 16px;
+        }
+
+        button {
+          width: 100%;
+          height: 40px;
+          font-size: 16px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div>
+      <h1 style="font-size: 40px; color: azure">About</h1>
+      <button style="width: 100px; height: 20px; border-radius: 10px">
+        <a href="index.html">Exit</a>
+      </button>
+      <button style="width: 100px; height: 20px; border-radius: 10px">
+        <a href="logein.html">Buy tickets</a>
+      </button>
+
+      <a href="https://youtube.com/shorts/jn8pmSKZXFQ">Video</a>
+    </div>
+
+    <div class="container">
+      <div class="first">
+        <div class="box1">
+          <img
+            style="width: 100%; height: 100%; object-fit: cover"
+            src="2025-09-27_16-09-08.png"
+          />
+        </div>
+        <div class="box2">
+          <h1>Lowdown on 2025/26 Champions League</h1>
+          <p>
+            All you need to know about the 71st season of Europe's elite club
+            competition.
+          </p>
+        </div>
+        <div class="box3">
+          <img
+            style="width: 100%; height: 100%; object-fit: cover"
+            src="2025-09-27_16-09-32.png"
+          />
+        </div>
+        <div class="box4">
+          <h1>Lowdown: 2026 final</h1>
+          <p>
+            History will be made when the 2025/26 UEFA Champions League season
+            concludes in Budapest, Hungary.
+          </p>
+        </div>
+        <div class="box5">
+          <img
+            style="width: 100%; height: 100%; object-fit: cover"
+            src="2025-09-27_16-10-43.png"
+          />
+        </div>
+        <div class="box6">
+          <h1>Regulations of the UEFA Champions League</h1>
+          <p>
+            The present regulations govern the rights, duties and
+            responsibilities of all parties participating and involved.
+          </p>
+        </div>
+        <div class="box7">
+          <img
+            style="width: 100%; height: 100%; object-fit: cover"
+            src="2025-09-27_16-11-27.png"
+          />
+        </div>
+        <div class="box8">
+          <h1>Chenpions Legue trophy</h1>
+          <p>
+            The occurrence of one or more of the anti-doping rule violations set
+            out in the UEFA Anti-Doping Regulations.
+          </p>
+        </div>
+        <div class="box9">
+          <img
+            style="width: 100%; height: 100%; object-fit: cover"
+            src="2025-09-27_16-12-26.png"
+          />
+        </div>
+        <div class="box10">
+          <h1>All time top scorers</h1>
+          <p>
+            Any party accepted by UEFA under contract to exercise the commercial
+            rights, and thereby participating directly or indirectly in the
+            financing of the competition
+          </p>
+        </div>
+      </div>
+      <div class="second">
+        <div class="box11">
+          <img
+            style="width: 100%; height: 100%; object-fit: cover"
+            src="2025-09-27_16-09-45.png"
+          />
+        </div>
+        <div class="box22">
+          <h1>New format Champions League</h1>
+          <p>
+            The 2024/25 edition of the UEFA Champions League will follow a new
+            format.The UEFA's other club competitions.
+          </p>
+        </div>
+        <div class="box33">
+          <img
+            style="width: 100%; height: 100%; object-fit: cover"
+            src="2025-09-27_16-11-07.png"
+          />
+        </div>
+        <div class="box44">
+          <h1>All-time honours board:</h1>
+          <p>Real Madrid lead the way with 15 European Cups, with AC Milan,</p>
+        </div>
+        <div class="box55">
+          <img
+            style="width: 100%; height: 100%; object-fit: cover"
+            src="2025-09-27_16-12-07.png"
+          />
+        </div>
+        <div class="box66">
+          <h1>2027 Women's Champions League.</h1>
+          <p>
+            Warsaw's National Stadium has been appointed to host the UEFA
+            Women's Champions League final in 2027.
+          </p>
+        </div>
+        <div class="box77">
+          <img
+            style="width: 100%; height: 100%; object-fit: cover"
+            src="2025-09-27_16-12-55.png"
+          />
+        </div>
+        <div class="box88">
+          <h1>UEFA Champions Leagu</h1>
+          <p>Who wrote it? What is it called? What are th</p>
+        </div>
+        <div class="box99">
+          <img
+            style="width: 100%; height: 100%; object-fit: cover"
+            src="2025-09-27_16-12-40.png"
+          />
+        </div>
+        <div class="box1010">
+          <h1>UEFA Champions League anthem will.</h1>
+          <p>
+            Known to set the hearts of many of the world's top footballers
+            aflutter, the UEFA Champions.
+          </p>
+        </div>
+      </div>
+      <div class="uch">
+        <div class="second">
+          <div class="box111">
+            <img
+              style="width: 100%; height: 100%; object-fit: cover"
+              src="2025-09-27_16-12-26.png"
+            />
+          </div>
+          <div class="box222">
+            <h1>New format Champions League</h1>
+            <p>
+              The 2024/25 edition of the UEFA Champions League will follow a new
+              format.The UEFA's other club competitions.
+            </p>
+          </div>
+          <div class="box333">
+            <img
+              style="width: 100%; height: 100%; object-fit: cover"
+              src="2025-09-27_16-12-55.png"
+            />
+          </div>
+          <div class="box444">
+            <h1>All-time honours board:</h1>
+            <p>
+              Real Madrid lead the way with 15 European Cups, with AC Milan,
+              Bayern and Liverpool their closest challengers on the all-time
+              honours list.
+            </p>
+          </div>
+          <div class="box555">
+            <img
+              style="width: 100%; height: 100%; object-fit: cover"
+              src="2025-09-27_16-12-07.png"
+            />
+          </div>
+          <div class="box666">
+            <h1>2027 Women's Champions League.</h1>
+            <p>
+              Warsaw's National Stadium has been appointed to host the UEFA
+              Women's Champions League final in 2027.
+            </p>
+          </div>
+          <div class="box777">
+            <img
+              style="width: 100%; height: 100%; object-fit: cover"
+              src="2025-09-27_16-09-32.png"
+            />
+          </div>
+          <div class="box888">
+            <h1>UEFA Champions League anthem:</h1>
+            <p>
+              Who wrote it? What is it called? What are the lyrics? Get all the
+              key information here.
+            </p>
+          </div>
+          <div class="box999">
+            <img
+              style="width: 100%; height: 100%; object-fit: cover"
+              src="2025-09-27_16-12-40.png"
+            />
+          </div>
+          <div class="box101010">
+            <h1>UEFA Champions League anthem will.</h1>
+            <p>
+              Known to set the hearts of many of the world's top footballers
+              aflutter, the UEFA Champions.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

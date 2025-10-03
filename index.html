@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .button {
+        width: 900px;
+        height: 150px;
+        border-radius: 30px;
+        background-color: rgb(13, 13, 46);
+        display: flex;
+        flex-direction: row;
+        color: aliceblue;
+        gap: 60px;
+        border: 2px;
+        border-color: azure;
+        align-items: center;
+      }
+      .button:hover {
+        background-color: rgba(240, 248, 255, 0.26);
+      }
+      .container {
+        width: 100%;
+        height: 80%;
+        min-height: 100vh;
+      }
+      .photo {
+        width: 1070px;
+        border-radius: 30px;
+      }
+      .end {
+        font-size: 80px;
+        margin-top: -2500px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        color: rgb(163, 201, 234);
+        width: 78.5%;
+        margin-left: 652px;
+        gap: 40px;
+        z-index: 2;
+      }
+      .centre {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        position: relative;
+        z-index: 2;
+        color: aliceblue;
+        gap: 60px;
+      }
+      .href {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: row;
+        gap: 70px;
+        width: 100%;
+        overflow-x: auto;
+
+        z-index: 2;
+        scrollbar-width: none;
+      }
+      .hreff {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: row;
+        gap: 70px;
+        width: 100%;
+        overflow-x: auto;
+
+        z-index: 2;
+        scrollbar-width: none;
+      }
+
+      .imgfon {
+        width: 78%;
+        height: 80%;
+        opacity: 0.2;
+        position: absolute;
+        z-index: 1;
+        margin-left: 640px;
+      }
+      @media (max-width: 900px) {
+        .video {
+          width: auto;
+        }
+        .button {
+          width: 95vw;
+          height: 70px;
+          font-size: 24px;
+          gap: 20px;
+        }
+        .photo {
+          width: 95vw;
+          max-width: 350px;
+          border-radius: 20px;
+        }
+        .end {
+          font-size: 32px;
+          margin-top: 0;
+          width: 100vw;
+          margin-left: 0;
+          padding: 10px;
+        }
+        .centre h1 {
+          font-size: 40px !important;
+          margin-top: 100px !important;
+        }
+        .container {
+          min-height: 100vh;
+          width: 100vw;
+        }
+        .imgfon {
+          width: 100vw;
+          margin-left: 0;
+          width: auto;
+        }
+        .href,
+        .hreff {
+          gap: 20px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <video
+        src="video_2025-09-27_16-37-26.mp4"
+        loop
+        autoplay
+        muted
+        style="position: absolute; z-index: 0; width: 100%; height: 80%"
+      >
+        my video
+      </video>
+      <img class="imgfon" src="photo_2025-09-27_16-37-34.jpg" />
+      <div class="centre">
+        <h1
+          style="font-size: 150px; margin-top: 900px; color: rgb(163, 201, 234)"
+        >
+          CHAMPIONS LEAGUE
+        </h1>
+        <button class="button">
+          <img
+            style="
+              width: 100px;
+              height: 100px;
+              border-radius: 50%;
+              margin-top: 10px;
+            "
+            src="photo_2025-09-27_17-26-37.jpg"
+          />
+
+          <a
+            style="font-size: 70px; color: rgb(163, 201, 234)"
+            href="teams.html"
+            >Teams</a
+          >
+        </button>
+        <button class="button">
+          <img
+            style="
+              width: 100px;
+              height: 100px;
+              border-radius: 50%;
+              margin-top: 10px;
+            "
+            src="photo_2025-09-27_17-26-37.jpg"
+          />
+
+          <a
+            style="font-size: 70px; color: rgb(163, 201, 234)"
+            href="about.html"
+            >About</a
+          >
+        </button>
+      </div>
+    </div>
+    <video
+      src="3bb20e62699f27b556ceaed70811f08c.mp4 "
+      loop
+      autoplay
+      muted
+      style="width: 78.5%; height: 80%; margin-top: -720px; margin-left: 650px"
+    ></video>
+    <div class="end">
+      <div
+        style="
+          background-color: rgba(35, 35, 95, 0.837);
+          border-radius: 30px;
+          padding: 30px;
+        "
+      >
+        <h1>Best of 2025-26 USL Matchday 1</h1>
+        <h4 style="color: aliceblue">
+          Match of the week Great Goals, Great Saves, Match Re-Run and more.
+        </h4>
+      </div>
+      <div class="href">
+        <a href="https://youtu.be/-ZKSm43DA7k?si=WFLpbgHg_7yZQtYM">
+          <img class="photo" src="2025-09-27_16-31-45.png" />
+        </a>
+
+        <a href="https://www.youtube.com/live/ENlNN2cr3Vc?si=KBJZYXqJi4wLQxsI"
+          ><img class="photo" src="2025-09-27_16-36-22.png"
+        /></a>
+
+        <a href="https://youtu.be/XKAV4qRIvJ8?si=YW8vgqVqTdaG0rIt"
+          ><img class="photo" src="2025-09-27_16-36-37.png"
+        /></a>
+
+        <a href="https://youtu.be/-g2g2au2buQ?si=BhkMoLqO-M-8JWTR"
+          ><img class="photo" src="2025-09-27_16-36-53.png"
+        /></a>
+        <a href="https://youtu.be/-ZKSm43DA7k?si=WFLpbgHg_7yZQtYM">
+          <img class="photo" src="2025-09-27_16-31-45.png" />
+        </a>
+
+        <a href="https://www.youtube.com/live/ENlNN2cr3Vc?si=KBJZYXqJi4wLQxsI"
+          ><img class="photo" src="2025-09-27_16-36-22.png"
+        /></a>
+
+        <a href="https://youtu.be/XKAV4qRIvJ8?si=YW8vgqVqTdaG0rIt"
+          ><img class="photo" src="2025-09-27_16-36-37.png"
+        /></a>
+      </div>
+      <div class="hreff">
+        <a href="https://youtu.be/-ZKSm43DA7k?si=WFLpbgHg_7yZQtYM"
+          ><img class="photo" src="2025-09-27_16-36-22.png"
+        /></a>
+
+        <a href="https://www.youtube.com/live/ENlNN2cr3Vc?si=KBJZYXqJi4wLQxsI"
+          ><img class="photo" src="2025-09-27_16-36-37.png"
+        /></a>
+
+        <a href="https://youtu.be/XKAV4qRIvJ8?si=YW8vgqVqTdaG0rIt"
+          ><img class="photo" src="2025-09-27_16-36-53.png"
+        /></a>
+
+        <a href="https://youtu.be/-g2g2au2buQ?si=BhkMoLqO-M-8JWTR"
+          ><img class="photo" src="2025-09-27_16-31-45.png"
+        /></a>
+        <a href="https://youtu.be/-ZKSm43DA7k?si=WFLpbgHg_7yZQtYM"
+          ><img class="photo" src="2025-09-27_16-36-22.png"
+        /></a>
+
+        <a href="https://www.youtube.com/live/ENlNN2cr3Vc?si=KBJZYXqJi4wLQxsI"
+          ><img class="photo" src="2025-09-27_16-36-37.png"
+        /></a>
+
+        <a href="https://youtu.be/XKAV4qRIvJ8?si=YW8vgqVqTdaG0rIt"
+          ><img class="photo" src="2025-09-27_16-36-53.png"
+        /></a>
+
+        <a href="https://youtu.be/-g2g2au2buQ?si=BhkMoLqO-M-8JWTR"
+          ><img class="photo" src="2025-09-27_16-31-45.png"
+        /></a>
+      </div>
+      <div
+        style="
+          display: flex;
+          flex-direction: row;
+          align-items: center;
+          justify-content: center;
+          gap: 20%;
+          margin-top: 170px;
+        "
+      >
+        <h5 style="color: rgb(240, 248, 255)">Download</h5>
+        <img
+          style="width: 400px; border-radius: 30px; height: 90px"
+          src="2025-09-27_16-15-50.png"
+        />
+      </div>
+    </div>
+    <div
+      style="
+        display: flex;
+        justify-content: center;
+        flex-direction: row;
+        align-items: center;
+        gap: 300px;
+        background-color: rgb(4, 4, 25);
+        color: azure;
+        width: 78.6%;
+        margin-left: 650px;
+        font-size: 60px;
+      "
+    >
+      <div style="display: flex; flex-direction: column">
+        <p>match</p>
+        <p>player</p>
+        <p>next match</p>
+      </div>
+
+      <div style="display: flex; flex-direction: column-reverse">
+        <p>match</p>
+        <p>player</p>
+        <p>next match</p>
+      </div>
+      <div style="display: flex; flex-direction: column-reverse">
+        <p>chempions</p>
+        <p>bye tickets</p>
+      </div>
+      <div style="display: flex; flex-direction: column">
+        <p>chempions</p>
+        <p>bye tickets</p>
+      </div>
+    </div>
+  </body>
+</html>
